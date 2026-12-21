@@ -12,3 +12,5 @@ Mini-projet Java de jeu sur grille 4x4 realise pour pratiquer Git et GitHub.
 
 ## Technologies utilisees
 - Java, Git, GitHub.
+## Compilation
+`javac -encoding UTF-8 src/*.java && java -cp src Main`
